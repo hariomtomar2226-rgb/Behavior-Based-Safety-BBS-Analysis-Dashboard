@@ -1,100 +1,235 @@
 # 🦺 Behavior-Based Safety (BBS) Analysis Dashboard
 
-An interactive Excel dashboard project focused on analyzing **workplace safety observations**, monitoring **safe** and **unsafe** behaviors, and identifying areas that require attention to improve workplace safety compliance.
+<div align="center">
 
-## 📌 Project Overview
+**Turning Workplace Safety Observations into Meaningful Insights**
 
-This project involves analyzing workplace safety observation data collected through a Behavior-Based Safety (BBS) checklist.
+An interactive Excel dashboard project focused on analyzing workplace safety behaviors, monitoring compliance, and identifying areas requiring management attention.
 
-The original dataset contained multiple safety inspection measures spread across numerous columns. Before performing the analysis, I used **Power Query** to clean, restructure, and transform the data into an analysis-ready format.
+<br>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_Query-742774?style=for-the-badge&logo=microsoftpowerquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Data_Analysis-263238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Interactive_Dashboard-0969DA?style=for-the-badge" />
+
+</div>
+
+---
+
+## 📊 Project at a Glance
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 292
+
+**Safety Observations**
+
+</td>
+<td align="center" width="25%">
+
+### 605
+
+**Employees Covered**
+
+</td>
+<td align="center" width="25%">
+
+### 32+
+
+**Checklist Measures**
+
+</td>
+<td align="center" width="25%">
+
+### 10
+
+**Safety Categories**
+
+</td>
+</tr>
+</table>
+
+## 🎯 Project Overview
+
+This project involves analyzing workplace safety observation data collected through a **Behavior-Based Safety (BBS) checklist**.
+
+The original dataset contained multiple safety inspection measures distributed across numerous columns, making direct analysis difficult.
+
+Using **Power Query**, I cleaned, restructured, and transformed the source data into an analysis-ready format.
 
 The final dataset covered **292 safety observations across 605 employees**, enabling an organized analysis of safety performance across different workplaces, observation categories, and inspection measures.
 
-The **objective** was **to transform raw safety checklist data into meaningful insights** that can help monitor workplace safety practices and identify potential areas of concern.
+**The objective:** Transform fragmented safety checklist data into meaningful insights that help monitor workplace safety practices and identify potential areas of concern.
 
-## 🎯 Business Objectives
+## 🔍 Business Objectives
 
-- Monitor safe and unsafe workplace behaviors.
-- Evaluate safety compliance across different workplaces.
-- Identify safety categories with higher unsafe observations.
-- Analyze safety performance across individual inspection measures.
-- Compare observations across observers and workplace locations.
-- Identify areas that may require additional safety training or corrective action.
+The analysis was designed to answer several important workplace safety questions:
 
-## 🛠️ Tools & Technologies
+| Business Question | Analytical Purpose |
+|:---|:---|
+| How are safe and unsafe observations distributed? | Monitor overall safety performance |
+| Which workplaces require greater attention? | Compare workplace-level safety performance |
+| Which safety categories have more unsafe observations? | Identify potential areas of concern |
+| Which individual inspection measures need attention? | Investigate specific unsafe behaviors |
+| How do observations vary across observers? | Examine observation patterns |
+| Where might additional safety training be required? | Support corrective and preventive actions |
 
-- **Microsoft Excel** – Data analysis, calculations, Pivot Tables, and dashboard development.
-- **Power Query** – Data cleaning, transformation, unpivoting, and data preparation.
-- **Mapping Tables** – Standardizing and categorizing safety inspection measures.
-- **Pivot Tables & Charts** – Summarizing safety observations.
-- **Conditional Formatting** – Highlighting safety performance patterns.
-- **Excel Formulas** – KPI calculations and analytical metrics.
+## ⚙️ Tools & Technologies
+
+| Tool | Application |
+|:---|:---|
+| **Microsoft Excel** | Data analysis, calculations, Pivot Tables and dashboard development |
+| **Power Query** | Data cleaning, transformation, unpivoting and data preparation |
+| **Mapping Tables** | Standardization and categorization of inspection measures |
+| **Pivot Tables & Charts** | Summarizing and analyzing safety observations |
+| **Conditional Formatting** | Highlighting safety performance patterns |
+| **Excel Formulas** | KPI calculations and analytical metrics |
+
+---
 
 ## 🔄 Data Preparation & Transformation
 
-Data preparation was a major part of this project because the original checklist data was spread across multiple columns.
+Data preparation was a major part of this project because the original checklist contained multiple safety inspection measures spread across different columns.
 
-The following steps were performed:
+The dataset required restructuring before meaningful analysis could begin.
 
-1. **Data Inspection:** Examined the original safety checklist structure and identified the measures requiring transformation.
-2. **Data Cleaning:** Cleaned and standardized the source data using Power Query.
-3. **Unpivoting:** Converted multiple safety inspection columns into a structured row-based format.
-4. **Safety Classification:** Standardized the safe and unsafe responses using a classification mapping.
-5. **Category Mapping:** Consolidated 32+ individual checklist measures into 10 broader safety categories using a mapping table.
-6. **Data Structuring:** Prepared the transformed dataset for analysis and dashboard development.
+### Data Transformation Workflow
 
-## 📊 Key Analysis Areas
+```mermaid
+flowchart TD
+    A["Raw BBS Checklist Data"] --> B["Data Inspection"]
+    B --> C["Cleaning & Standardization"]
+    C --> D["Unpivot Safety Measures"]
+    D --> E["Safe / Unsafe Classification"]
+    E --> F["Category Mapping"]
+    F --> G["Analysis-Ready Dataset"]
+    G --> H["Pivot Tables & KPI Calculations"]
+    H --> I["Interactive Excel Dashboard"]
 
-The dashboard focuses on the following areas:
+    classDef source fill:#263238,color:#fff,stroke:#263238
+    classDef process fill:#0969DA,color:#fff,stroke:#0969DA
+    classDef output fill:#217346,color:#fff,stroke:#217346
 
-- 🦺 **Overall Safety Performance:** Monitoring safe and unsafe observations.
-- 🏭 **Workplace Analysis:** Comparing safety performance across different workplaces.
-- 📋 **Category-Level Analysis:** Evaluating safety performance across 10 consolidated categories.
-- 🔍 **Inspection Measure Analysis:** Identifying specific checklist measures associated with unsafe observations.
-- 👥 **Observer Analysis:** Examining observations recorded by different observers.
-- 📈 **Compliance Monitoring:** Understanding patterns in workplace safety observations.
+    class A source
+    class B,C,D,E,F,G,H process
+    class I output
+```
+
+### Key Transformation Steps
+
+**01. Data Inspection**
+
+Examined the original safety checklist structure and identified the measures requiring transformation.
+
+**02. Data Cleaning**
+
+Cleaned and standardized the source data using Power Query.
+
+**03. Data Restructuring**
+
+Unpivoted multiple safety inspection columns into a structured row-based format.
+
+**04. Safety Classification**
+
+Standardized safe and unsafe responses using a classification mapping.
+
+**05. Category Mapping**
+
+Consolidated **32+ individual checklist measures into 10 broader safety categories** using a mapping table.
+
+**06. Data Structuring**
+
+Prepared the transformed dataset for analysis and dashboard development.
+
+---
+
+## 📈 Key Analysis Areas
+
+The dashboard provides multiple perspectives on workplace safety performance.
+
+| Analysis Area | What It Examines |
+|:---|:---|
+| 🦺 Overall Safety Performance | Distribution of safe and unsafe observations |
+| 🏭 Workplace Analysis | Safety performance across different workplaces |
+| 📋 Category-Level Analysis | Performance across 10 consolidated safety categories |
+| 🔍 Inspection Measure Analysis | Specific checklist measures associated with unsafe observations |
+| 👥 Observer Analysis | Observations recorded by different observers |
+| 📊 Compliance Monitoring | Patterns in workplace safety observations |
+
+---
 
 ## 📌 Dataset Overview
 
 | Metric | Details |
-|---|---:|
-| Total Safety Observations | 292 |
-| Employees Covered | 605 |
-| Individual Checklist Measures | 32+ |
-| Consolidated Safety Categories | 10 |
+|:---|---:|
+| Total Safety Observations | **292** |
+| Employees Covered | **605** |
+| Individual Checklist Measures | **32+** |
+| Consolidated Safety Categories | **10** |
 | Primary Classification | Safe / Unsafe |
+
+---
 
 ## 💡 Business Value & Recommendations
 
-The analysis provides a structured way to monitor workplace safety practices and identify areas requiring management attention.
+The purpose of this analysis extends beyond counting safe and unsafe observations.
 
-Potential actions informed by the analysis include:
+By organizing the checklist data into meaningful analytical categories, the dashboard provides a structured approach to identifying potential safety concerns.
 
-- Prioritize safety categories with a higher proportion of unsafe observations.
-- Investigate recurring unsafe behaviors at specific workplaces.
-- Identify inspection measures that may require targeted safety training.
-- Use observation trends to guide corrective and preventive actions.
-- Monitor safety compliance regularly to evaluate improvement initiatives.
+Potential management actions informed by the analysis include:
 
+- **Prioritize safety categories:** Focus attention on categories with a higher proportion of unsafe observations.
+- **Investigate workplace patterns:** Examine recurring unsafe behaviors at specific workplaces.
+- **Target safety training:** Identify inspection measures that may require additional employee awareness or training.
+- **Strengthen corrective actions:** Use observation patterns to guide corrective and preventive measures.
+- **Monitor improvements:** Track safety compliance regularly to evaluate the effectiveness of improvement initiatives.
 
-## 🎓 Skills Demonstrated
+> **Analytical perspective:** Effective safety monitoring requires more than counting observations. It involves identifying where unsafe behaviors occur, understanding recurring patterns, and translating those findings into preventive action.
 
-- Data Cleaning & Transformation
-- Power Query
-- Data Restructuring & Unpivoting
-- Data Standardization
-- Mapping Table Development
-- Exploratory Data Analysis
-- Workplace Safety Analysis
-- KPI Development
-- Excel Pivot Tables & Charts
-- Interactive Dashboard Development
-- Business Insight Generation
+---
 
-## 👤 Author
+## 🧠 Skills Demonstrated
+
+<div align="center">
+
+| Technical Skills | Analytical Skills |
+|:---|:---|
+| Data Cleaning & Transformation | Exploratory Data Analysis |
+| Power Query | Workplace Safety Analysis |
+| Data Restructuring & Unpivoting | Business Problem Understanding |
+| Data Standardization | KPI Development |
+| Mapping Table Development | Insight Generation |
+| Excel Pivot Tables & Charts | Interactive Dashboard Development |
+
+</div>
+
+---
+
+## 👤 About the Author
+
+<div align="center">
 
 **Hariom Tomar**
 
 Data Analyst | SQL | Power BI | Excel | Tableau
 
-🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/hariom-tomar-b2021b19b/)
+*Uncovering patterns in data. Connecting insights to decisions. Driving better business outcomes.*
+
+<br>
+
+<a href="https://www.linkedin.com/in/hariom-tomar-b2021b19b/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://hariomtomar2226-rgb.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-238636?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/hariomtomar2226-rgb">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
